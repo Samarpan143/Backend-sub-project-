@@ -1,0 +1,68 @@
+﻿@baseUrl = https://localhost:7000
+
+### Test Database Connection (via API)
+GET {{baseUrl}}/api/titles
+Accept: application/json
+
+### Get Specific Title
+GET {{baseUrl}}/api/titles/tt0133093
+Accept: application/json
+
+### Get Persons
+GET {{baseUrl}}/api/persons
+Accept: application/json
+
+### Get Genres
+GET {{baseUrl}}/api/genres
+Accept: application/json
+
+### Get Professions
+GET {{baseUrl}}/api/professions
+Accept: application/json
+
+### Register New User
+POST {{baseUrl}}/api/users/register
+Content-Type: application/json
+
+{
+  "username": "testuser1",
+  "email": "test1@test.com",
+  "password": "testpassword1234"
+}
+
+### Login User
+POST {{baseUrl}}/api/users/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "testpassword123"
+}
+
+### Search Titles (Simple)
+GET {{baseUrl}}/api/search/simple?q=matrix
+Authorization: testuser
+Accept: application/json
+
+### Search Persons
+GET {{baseUrl}}/api/search/persons?q=smith
+Accept: application/json
+
+### Get User Ratings (Requires Authentication)
+GET {{baseUrl}}/api/users/1/ratings
+Authorization: testuser
+Accept: application/json
+
+### Create User Rating
+POST {{baseUrl}}/api/users/1/ratings
+Authorization: testuser
+Content-Type: application/json
+
+{
+  "titleTConst": "tt0133093",
+  "rating": 9
+}
+
+### Test Database Health
+GET {{baseUrl}}/api/titles/count
+Accept: application/json

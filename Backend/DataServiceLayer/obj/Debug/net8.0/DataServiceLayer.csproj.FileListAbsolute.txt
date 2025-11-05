@@ -1,0 +1,13 @@
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\bin\Debug\net8.0\DataServiceLayer.deps.json
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\bin\Debug\net8.0\DataServiceLayer.dll
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\bin\Debug\net8.0\DataServiceLayer.pdb
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.csproj.AssemblyReference.cache
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.AssemblyInfoInputs.cache
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.AssemblyInfo.cs
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.csproj.CoreCompileInputs.cache
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.sourcelink.json
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.dll
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\refint\DataServiceLayer.dll
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\DataServiceLayer.pdb
+C:\Users\Samar\Desktop\Backend\Backend\DataServiceLayer\obj\Debug\net8.0\ref\DataServiceLayer.dll
